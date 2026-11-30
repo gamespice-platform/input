@@ -1,4 +1,4 @@
-[![Input - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/139-gs-input)
+[![Input - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/input/main/docs/banner.png)](https://moddingcommunity.com/a/139-gs-input)
 
 Godot 4.7+ addon for input: declared actions, device profiles for keyboard and mouse, gamepad and touch, rebinding with conflict detection, and one sampled intent per tick. Part of the [GameSpice](https://github.com/gamespice-platform) family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
