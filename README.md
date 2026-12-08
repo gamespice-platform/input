@@ -6,10 +6,27 @@ gs-input is a [GameSpice](https://gamespice.net) addon under the MIT licence. Cl
 
 The addon is the data model: which actions a game has, what each device binds them to, who clashes, and what one tick of input looked like as plain values. The data model never reads `Input` or edits `InputMap`. `GSInputText` (event to short text and back, pure) and `GSInputMap` (apply text to `InputMap` actions) are the two classes that do the event step.
 
-## Install
+## Install / Getting started
 
 1. Copy `addons/gs_input/` and `addons/gs_core/` into your project.
 2. Enable gs-input in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/input
+cp -r input/addons/gs_input your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Class | What it does |
+| --- | --- |
+| `GSInputActionSet` | The declared actions of a game and what each device binds them to. |
+| `GSInputConfig` | Every tunable of the input model. |
+| `GSInputConflicts` | Finds bindings two actions of one context share, for a rebinding screen that wants to show them (the set itself refuses them on rebind, but defaults and loaded profiles can arrive already in conflict). |
+| `GSInputIntent` | One tick of sampled input as plain values: which buttons are down, what each axis reads, and which buttons went down or up since the previous tick. |
+| `GSInputMap` | Applies binding text ([GSInputText]) to [InputMap] actions: create, replace, describe. |
+| `GSInputText` | One input binding as a short string, and back again. |
+| `GSInputVocab` | Converts between the two spellings of one binding. |
 
 ## Quick start
 
